@@ -52,7 +52,7 @@ enum WatchTweakCatalog {
     ]
 
     static let regions = [("United States", "LL", "LL/A"), ("Hong Kong", "ZA", "ZA/A"),
-                          ("Japan", "J", "J/A"), ("China (Mainland)", "CH", "CH/A"),
+                          ("Japan", "J", "J/A"), ("China Mainland", "CH", "CH/A"),
                           ("Taiwan", "TA", "TA/A"), ("United Kingdom", "B", "B/A"), ("Canada", "C", "C/A")]
     static let resolutions = [("SE · 40 mm", 324, 394), ("SE · 44 mm", 368, 448),
                               ("S7–S9 · 41 mm", 352, 430), ("S7–S9 · 45 mm", 396, 484),
@@ -158,7 +158,7 @@ enum WatchTweakCatalog {
     static func apply(_ identifiers: Set<String>, to plist: GestaltPlist, build: String, regionIdentifier: String = "", ultraFaceClass: Int? = nil, original: GestaltPlist? = nil, hardwareIdentifier: String = "", directory: URL? = nil) throws -> GestaltPlist {
         var result = plist
         for id in identifiers.sorted() {
-            guard let definition = definitions.first(where: { $0.id == id }) else { throw WatchMGWire.failure("Unknown Watch preset.") }
+            guard let definition = definitions.first(where: { $0.id == id }) else { throw WatchMGWire.failure(String(localized: "Unknown Watch preset.")) }
             if !definition.isFace {
                 for key in definition.keys { result.setCacheExtra(true, forKey: key) }
                 if id == "intelligence" { adjustIntelligenceRegion(&result, regionIdentifier: regionIdentifier) }

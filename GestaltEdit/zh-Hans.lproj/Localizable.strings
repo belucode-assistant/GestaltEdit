@@ -334,3 +334,17 @@
 "Devices" = "设备";
 "iOS 26 Is Not Supported" = "不支持 iOS 26";
 "On-device MobileGestalt editing requires iOS / iPadOS 27 or later. iOS / iPadOS 26 is not supported." = "设备端 MobileGestalt 编辑需要 iOS / iPadOS 27 或更高版本，不支持 iOS / iPadOS 26。";
+
+/* Localization gap fixes */
+"Resolution" = "分辨率";
+"Unknown Watch preset." = "未知的 Watch 预设。";
+"iPhone Live Wallpaper" = "iPhone 动态壁纸";
+"Placard, iPhone live wallpaper. Opens GitHub." = "Placard，iPhone 动态壁纸，点击打开 GitHub";
+"Douyin" = "抖音";
+"SUSS · %@" = "SUSS · %@";
+"SE · 40 mm" = "SE · 40 毫米";
+"SE · 44 mm" = "SE · 44 毫米";
+"S7–S9 · 41 mm" = "S7–S9 · 41 毫米";
+"S7–S9 · 45 mm" = "S7–S9 · 45 毫米";
+"S10–S12 · 42 mm" = "S10–S12 · 42 毫米";
+"S10–S12 · 46 mm" = "S10–S12 · 46 毫米";

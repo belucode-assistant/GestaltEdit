@@ -300,7 +300,7 @@ private struct PlacardPromotionLink: View {
                 VStack(alignment: .leading, spacing: 2) {
                     Text("Placard")
                         .font(.body.weight(.medium))
-                    Text("iPhone 动态壁纸")
+                    Text("iPhone Live Wallpaper")
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
                 }
@@ -310,7 +310,7 @@ private struct PlacardPromotionLink: View {
             .frame(minHeight: 40)
         }
         .accessibilityElement(children: .combine)
-        .accessibilityLabel("Placard，iPhone 动态壁纸，点击打开 GitHub")
+        .accessibilityLabel("Placard, iPhone live wallpaper. Opens GitHub.")
     }
 
     private var placardIcon: Image {
@@ -342,7 +342,7 @@ private struct DeveloperFooter: View {
             Spacer(minLength: 0)
 
             HStack(spacing: 0) {
-                socialLink("Douyin", label: "抖音", destination: douyinURL)
+                socialLink("Douyin", label: String(localized: "Douyin"), destination: douyinURL)
                 socialLink("X", label: "X", destination: xURL)
                 socialLink("GitHub", label: "GitHub", destination: githubURL)
             }

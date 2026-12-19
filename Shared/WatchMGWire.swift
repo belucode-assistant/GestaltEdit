@@ -10,7 +10,7 @@ enum WatchMGWire {
     }
     static func decode(_ data: Data) throws -> [String: Any] {
         guard let result = try PropertyListSerialization.propertyList(from: data, options: [], format: nil) as? [String: Any],
-              result["CacheExtra"] is [String: Any] else { throw failure("Invalid MobileGestalt file.") }
+              result["CacheExtra"] is [String: Any] else { throw failure(String(localized: "Invalid MobileGestalt file.")) }
         return result
     }
     static func failure(_ message: String) -> NSError {

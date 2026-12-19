@@ -49,7 +49,7 @@ BOOL GestaltWatchStartRespring(NSError **error) {
     id webView = ((id (*)(id, SEL, CGRect, id))objc_msgSend)(bq_send_id(webViewClass, "alloc"), sel_registerName("initWithFrame:configuration:"), bounds, config);
     id overlay = ((id (*)(id, SEL, CGRect))objc_msgSend)(bq_send_id(viewClass, "alloc"), sel_registerName("initWithFrame:"), bounds);
     if (!webView || !overlay) {
-        if (error) *error = [NSError errorWithDomain:@"GestaltEdit.WatchRespring" code:2 userInfo:@{NSLocalizedDescriptionKey: @"Could not prepare Watch interface restart."}];
+        if (error) *error = [NSError errorWithDomain:@"GestaltEdit.WatchRespring" code:2 userInfo:@{NSLocalizedDescriptionKey: NSLocalizedString(@"Could not prepare Watch interface restart.", nil)}];
         return NO;
     }
     ((void (*)(id, SEL, id))objc_msgSend)(overlay, sel_registerName("setBackgroundColor:"), bq_send_id(colorClass, "blackColor"));

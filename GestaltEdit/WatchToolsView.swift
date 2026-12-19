@@ -70,13 +70,13 @@ struct WatchToolsSections: View {
             Picker("Region Code", selection: $viewModel.watchRegionCode) {
                 Text("No Change").tag("")
                 ForEach(WatchTweakCatalog.regions, id: \.1) { region in
-                    Text(region.0).tag(region.1)
+                    Text(LocalizedStringKey(region.0)).tag(region.1)
                 }
             }
             Picker("Sales Region", selection: $viewModel.watchSalesRegion) {
                 Text("No Change").tag("")
                 ForEach(WatchTweakCatalog.regions, id: \.2) { region in
-                    Text(region.0).tag(region.2)
+                    Text(LocalizedStringKey(region.0)).tag(region.2)
                 }
             }
         }
@@ -85,7 +85,7 @@ struct WatchToolsSections: View {
                 Text("No Change").tag(-1)
                 ForEach(WatchTweakCatalog.resolutions.indices, id: \.self) { index in
                     let resolution = WatchTweakCatalog.resolutions[index]
-                    Text("\(resolution.0) · \(resolution.1) × \(resolution.2)").tag(index)
+                    (Text(LocalizedStringKey(resolution.0)) + Text(verbatim: " · \(resolution.1) × \(resolution.2)")).tag(index)
                 }
             }
         }

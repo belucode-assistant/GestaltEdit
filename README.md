@@ -20,7 +20,8 @@
 <a href="https://github.com/frs0n/GestaltEdit/releases/latest"><b>Download IPA</b></a> ·
 <a href="#requirements">Requirements</a> ·
 <a href="#install">Install</a> ·
-<a href="README.zh-CN.md">简体中文</a>
+<a href="README.zh-CN.md">简体中文</a> ·
+<a href="README.tr.md">Türkçe</a>
 
 </div>
 

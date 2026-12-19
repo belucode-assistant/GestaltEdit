@@ -21,6 +21,9 @@ jobs:
       - name: Check out source
         uses: actions/checkout@v7
 
+      - name: Validate localizations
+        run: python3 Scripts/validate_localizations.py
+
       - name: Build unsigned archive
         run: |
           xcodebuild archive \

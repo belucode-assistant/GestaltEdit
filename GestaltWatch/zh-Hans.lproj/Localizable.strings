@@ -82,3 +82,6 @@
 "Saved. Waiting for the iPhone to restart the watch interface." = "已保存，正在等待 iPhone 自动重启手表界面。";
 "The current Apple Watch file will be backed up first. The watch interface will restart automatically after restoring." = "恢复前会先备份 Apple Watch 当前的文件，恢复后会自动重启手表界面。";
 "watchOS 26 is not supported." = "暂不支持 watchOS 26。";
+
+/* Localization gap fixes */
+"Could not prepare Watch interface restart." = "无法准备重启手表界面。";

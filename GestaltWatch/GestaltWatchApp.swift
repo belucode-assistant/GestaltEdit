@@ -75,10 +75,10 @@ final class WatchMGHelper: NSObject, ObservableObject, WCSessionDelegate {
                 }
                 if message["operation"] as? String == "respring" {
                     guard message["deviceID"] as? String == identifier else {
-                        throw WatchMGWire.failure("The selected Apple Watch has changed. Reload before continuing.")
+                        throw WatchMGWire.failure(String(localized: "The selected Apple Watch has changed. Reload before continuing."))
                     }
                     var error: NSError?
-                    guard GestaltWatchStartRespring(&error) else { throw error ?? WatchMGWire.failure("Could not prepare Watch interface restart.") }
+                    guard GestaltWatchStartRespring(&error) else { throw error ?? WatchMGWire.failure(String(localized: "Could not prepare Watch interface restart.")) }
                     replyHandler(["accepted": true])
                     return
                 }
